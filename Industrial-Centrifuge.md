@@ -2,7 +2,7 @@
 ```java
 import mods.gtclassic.IndustrialCentrifuge;```
 
-# Method
+## Method
 ```java
 /*
  * Arguments: output, input1, input2, totalEu
