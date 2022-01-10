@@ -1,5 +1,6 @@
 ## Class
-```java import mods.gtclassic.IndustrialCentrifuge;```
+```java 
+import mods.gtclassic.IndustrialCentrifuge;```
 
 
 
