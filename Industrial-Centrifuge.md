@@ -1,8 +1,10 @@
 ## Class
-```import mods.gtclassic.IndustrialCentrifuge;```
+```java
+import mods.gtclassic.IndustrialCentrifuge;```
 
 # Method
-```/*
+```java
+/*
  * Arguments: output, input1, input2, totalEu
  *   - IItemStack[] output
  *   - IIngredient input1
@@ -12,7 +14,8 @@
 IndustrialCentrifuge.addRecipe([<minecraft:diamond_block>, <minecraft:diamond>], <minecraft:dirt> * 64, <minecraft:grass> * 64, 6400);
 IndustrialCentrifuge.addRecipe([<minecraft:diamond_block>, <minecraft:diamond>], <minecraft:dirt> * 64, 6400);```
 
-```/*
+```java
+/*
  * Adds Recipe that takes empty glass tubes as the second input.
  * Arguments: output, input1, cells, totalEu
  *   - IItemStack[] output
